@@ -30,7 +30,6 @@ loops and control flow, [your beyond-the-unit concept].
 
 ## Project files
 - `program.cpp` - the full program
-- `screenshots/` - progress screenshots from each stage of development
 
 ## Video
 [https://youtu.be/YPf8VCmlxuo]
